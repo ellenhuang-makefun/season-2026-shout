@@ -6,11 +6,14 @@
 
 Competition: https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355
 
-Caught at the login screen again. The password is a season, 2026
-and an exclamation mark, because IT rotates it every 90 days. The
-problem is no longer the password. It is which season of life
-this is.
+Ninety days at a time, the login screen asks again.
+The password shape is remembered perfectly well.
+A season comes first, then the year, then a shout.
+Which season it was is the part that got away.
+That is the whole excuse, and it fits one line.
 
-Run `python3 main.py`. It prints the one line and writes the same
-text to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR`, or `/output` when
-unset. The entry is 122 characters, inside the 140-character gate.
+To run it, use `python3 main.py` from this folder.
+It prints the excuse and also writes `entry.txt`.
+The file lands in `$MAKEFUN_OUTPUT_DIR` when set.
+Otherwise it lands in `/output`, as the kit expects.
+The line is 122 characters, under the 140 cap.
